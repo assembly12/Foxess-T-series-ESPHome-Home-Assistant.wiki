@@ -10,3 +10,4 @@ Parts list:
 * Connector to plug in the inverter (this is supplied with the inverter)
 
 
+![wiring](https://user-images.githubusercontent.com/106449034/193420608-982ccd6a-a78a-40dc-b6a1-24e21e37a6c2.jpg)
