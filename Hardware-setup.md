@@ -32,3 +32,15 @@ The Parts list looks as follows:
 
 The ESP sits on header pins and the voltage divider sits underneath the ESP:
 ![20230206_190343](https://user-images.githubusercontent.com/106449034/217619937-891bc255-6fbc-4e9f-88b9-1d8206e2355d.jpg)
+
+To enable the AHT10 temperature and humidity add the following to the YAML:
+```
+i2c:
+
+sensor:
+  - platform: aht10
+    temperature:
+      name: "Foxess inverter ambient Temperature"
+    humidity:
+      name: "Foxess inverter ambient Humidity"
+```
