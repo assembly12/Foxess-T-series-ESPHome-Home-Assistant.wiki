@@ -12,3 +12,16 @@ Parts list:
 
 
 ![wiring](https://user-images.githubusercontent.com/106449034/194697208-86bee6d5-4783-4d08-81a7-565d07a63020.jpg)
+
+Alternatively you can use the gerber file to order a pcb
+In this case you will need some specific breakout-boards that fit the dimensions and pinout.
+
+The Parts list looks as follows:
+* pcb (order the gerber file at for instance jlcpcb or pcbway)
+* ESP32 Dev kit c with 38 pins ([example](https://www.amazon.de/AZDelivery-NodeMCU-Development-Nachfolgermodell-ESP8266/dp/B071P98VTG/ref=sr_1_2_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=31ALOK4N4JP8M&keywords=esp32&qid=1675879500&sprefix=esp3%2Caps%2C140&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&smid=A1X7QLRQH87QA3&th=1))
+* rs485 to TTL module ([example](https://www.amazon.de/DollaTek-MAX485-RS485-RS-485-Entwicklungsboard/dp/B07DK4QG6H/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1FDZBWOH0L8IV&keywords=rs485&qid=1675879857&sprefix=rs485%2Caps%2C207&sr=8-3))
+* MP1584EN voltagregulator ([example](https://www.amazon.de/Senbeeda-MP1584EN-Converter-Abw%C3%A4rts-verstellbares/dp/B09K3H72QV/ref=sr_1_2_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1U9ZYAON3MRMX&keywords=MP1584EN&qid=1675879890&sprefix=mp1584en%2Caps%2C139&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1))
+* Connector to plug in the inverter (this is supplied with the inverter)
+* header pins ([example](https://www.amazon.de/Einreihige-Buchsenleiste-Stiftleiste-Hochwertige-Kompatibel/dp/B09Z6X2DVR/ref=sr_1_10?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=23D1NXRD83DFH&keywords=header+pins&qid=1675879923&sprefix=header+pins%2Caps%2C146&sr=8-10))
+* AHT10 (optional) ([example](https://www.amazon.de/OPLLER-Hochpr%C3%A4Zises-Temperatur-Feuchtigkeits-Kommunikation/dp/B0BJNN98BG/ref=sr_1_3_sspa?crid=2S1K80EQPQRY7&keywords=aht10&qid=1675879959&sprefix=aht%2Caps%2C123&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1))
+* screwterminal 2x2 5mm ([example](https://www.amazon.de/Terminal-Schraubklemme-Steckverbinder-Arduino-Pin-110pcs/dp/B087RL3JC6/ref=sr_1_18_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=UFPV959BDSV8&keywords=screw+terminal&qid=1675880029&sprefix=screwterminal%2Caps%2C164&sr=8-18-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1))
