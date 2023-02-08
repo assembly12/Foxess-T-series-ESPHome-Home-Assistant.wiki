@@ -25,3 +25,10 @@ The Parts list looks as follows:
 * header pins ([example](https://www.amazon.de/Einreihige-Buchsenleiste-Stiftleiste-Hochwertige-Kompatibel/dp/B09Z6X2DVR/ref=sr_1_10?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=23D1NXRD83DFH&keywords=header+pins&qid=1675879923&sprefix=header+pins%2Caps%2C146&sr=8-10))
 * AHT10 (optional) ([example](https://www.amazon.de/OPLLER-Hochpr%C3%A4Zises-Temperatur-Feuchtigkeits-Kommunikation/dp/B0BJNN98BG/ref=sr_1_3_sspa?crid=2S1K80EQPQRY7&keywords=aht10&qid=1675879959&sprefix=aht%2Caps%2C123&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1))
 * screwterminal 2x2 5mm ([example](https://www.amazon.de/Terminal-Schraubklemme-Steckverbinder-Arduino-Pin-110pcs/dp/B087RL3JC6/ref=sr_1_18_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=UFPV959BDSV8&keywords=screw+terminal&qid=1675880029&sprefix=screwterminal%2Caps%2C164&sr=8-18-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1))
+
+![Screenshot 2022-10-09 104105](https://user-images.githubusercontent.com/106449034/217620032-305de170-1467-4b1a-a303-85153bc14c6a.jpg)
+
+![20230206_190439](https://user-images.githubusercontent.com/106449034/217619974-96718f67-b86c-4043-a650-18a4dede71c5.jpg)
+
+The ESP sits on header pins and the voltage divider sits underneath the ESP:
+![20230206_190343](https://user-images.githubusercontent.com/106449034/217619937-891bc255-6fbc-4e9f-88b9-1d8206e2355d.jpg)
